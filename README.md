@@ -1,5 +1,5 @@
 # About Me:
-Curious mind committed to built useful tech solutions while learning and bettering my skills in Product,Infrastructure,Cybersecurity,Cloud and AI
+Curious mind committed to built useful tech solutions for the African Market while learning and bettering my skills in Product,Infrastructure,Cybersecurity,Cloud and AI
 
 
 ## 🌐 Socials:
